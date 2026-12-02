@@ -1,0 +1,1 @@
+{"name":"harvestlink","version":"1.0.0","private":true,"description":"Farmer marketplace for local use and AWS EC2","engines":{"node":">=24"},"scripts":{"start":"node server.js","demo":"node server.js --demo","test":"node --test tests/*.test.js functions/domain.test.js"}}

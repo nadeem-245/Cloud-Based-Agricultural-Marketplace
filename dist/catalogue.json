@@ -1,0 +1,23 @@
+[
+ {"id":"tomato","name":"Tomato","category":"Vegetables","aliases":["tomatoes"]},
+ {"id":"onion","name":"Onion","category":"Vegetables","aliases":["onions"]},
+ {"id":"potato","name":"Potato","category":"Vegetables","aliases":["potatoes"]},
+ {"id":"chilli","name":"Green chilli","category":"Vegetables","aliases":["chilly","chilli","chillies","chili","chilies"]},
+ {"id":"carrot","name":"Carrot","category":"Vegetables","aliases":["carrots"]},
+ {"id":"broccoli","name":"Broccoli","category":"Vegetables","aliases":[]},
+ {"id":"corn","name":"Sweet corn","category":"Vegetables","aliases":["corn"]},
+ {"id":"cabbage","name":"Cabbage","category":"Vegetables","aliases":["cabbages"]},
+ {"id":"cauliflower","name":"Cauliflower","category":"Vegetables","aliases":[]},
+ {"id":"brinjal","name":"Brinjal","category":"Vegetables","aliases":["eggplant","aubergine"]},
+ {"id":"spinach","name":"Spinach","category":"Vegetables","aliases":[]},
+ {"id":"banana","name":"Banana","category":"Fruits","aliases":["bananas"]},
+ {"id":"pomegranate","name":"Pomegranate","category":"Fruits","aliases":["pomegranates"]},
+ {"id":"mango","name":"Mango","category":"Fruits","aliases":["mangoes","mangos"]},
+ {"id":"apple","name":"Apple","category":"Fruits","aliases":["apples"]},
+ {"id":"orange","name":"Orange","category":"Fruits","aliases":["oranges"]},
+ {"id":"grapes","name":"Grapes","category":"Fruits","aliases":["grape"]},
+ {"id":"rice","name":"Rice","category":"Grains","aliases":[]},
+ {"id":"wheat","name":"Wheat","category":"Grains","aliases":[]},
+ {"id":"ragi","name":"Ragi","category":"Grains","aliases":["finger millet"]},
+ {"id":"jowar","name":"Jowar","category":"Grains","aliases":["sorghum"]}
+]

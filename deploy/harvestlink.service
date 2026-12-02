@@ -1,0 +1,28 @@
+[Unit]
+Description=HarvestLink Cloud Agricultural Marketplace
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=harvestlink
+Group=harvestlink
+WorkingDirectory=/opt/harvestlink
+ExecStart=/usr/bin/node /opt/harvestlink/server.js
+Environment=NODE_ENV=production
+Environment=HOST=127.0.0.1
+Environment=PORT=3000
+Environment=TRUST_PROXY=1
+Environment=DATA_DIR=/var/lib/harvestlink
+Environment=APP_ORIGIN=https://your-domain.example
+EnvironmentFile=-/etc/harvestlink.env
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=15
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/harvestlink
+
+[Install]
+WantedBy=multi-user.target

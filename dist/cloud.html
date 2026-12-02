@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HarvestLink · Cloud Agricultural Marketplace</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="workspace.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="/">✳ HarvestLink<span>FROM SOIL TO TABLE</span></a>
+    <nav id="cloud-nav" aria-label="Main navigation"></nav>
+    <div class="sidebar-bottom">
+      <span class="leaf-mark">✳</span>
+      <strong>Good food. Fair prices.</strong>
+      <p>A closer connection between farms and families.</p>
+      <details id="demo-details" hidden><summary>Demo account details</summary></details>
+    </div>
+  </aside>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="breadcrumb">YOUR LOCAL MARKETPLACE</p>
+        <strong id="page-title">Marketplace</strong>
+      </div>
+      <div id="session"></div>
+    </header>
+    <main id="cloud-main">
+      <div id="message" role="status"></div>
+      <section id="screen">
+        <h1>Your community.<br>Your marketplace.</h1>
+        <p>Loading…</p>
+      </section>
+    </main>
+    <footer>
+      <span>Fresh connections. Fairer beginnings.</span>
+      <span id="connection">Connecting…</span>
+    </footer>
+  </div>
+  <dialog id="cloud-dialog">
+    <button id="close-dialog" class="close" aria-label="Close">✕</button>
+    <div id="dialog-body"></div>
+  </dialog>
+  <script type="module" src="cloud.js"></script>
+</body>
+</html>

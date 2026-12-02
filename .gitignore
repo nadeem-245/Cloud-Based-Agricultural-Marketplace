@@ -1,0 +1,10 @@
+node_modules/
+.firebase/
+*-debug.log
+outputs/
+.env*
+service-account*.json
+data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
